@@ -1,0 +1,31 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char ism[50];
+    char mashgulot[100];
+    char bio[300];
+    int len;
+
+    fgets(ism, sizeof(ism), stdin);
+    len = strlen(ism);
+    if (len > 0 && ism[len - 1] == '\n') {
+        ism[len - 1] = '\0';
+    }
+
+    fgets(mashgulot, sizeof(mashgulot), stdin);
+    len = strlen(mashgulot);
+    if (len > 0 && mashgulot[len - 1] == '\n') {
+        mashgulot[len - 1] = '\0';
+    }
+
+    strcpy(bio, "Salom! Mening ismim ");
+    strcat(bio, ism);
+    strcat(bio, ". Men ");
+    strcat(bio, mashgulot);
+    strcat(bio, "ni yoqtiraman.");
+
+    printf("%s\n", bio);
+
+    return 0;
+}

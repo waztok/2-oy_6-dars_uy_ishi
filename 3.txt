@@ -1,0 +1,28 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char nik[100];
+    int son = 0;
+
+    printf("gaming nickname kiriting: ");
+    fgets(nik, sizeof(nik), stdin);
+
+    int nik2 = strcspn(nik, "\n");
+    nik[nik2] = '\0';
+
+    for (int harf = 0; nik[harf] != '\0'; harf++) {
+        if (nik[harf] >= '0' && nik[harf] <= '9') {
+            son = 1;
+            break;
+        }
+    }
+
+    if (son) {
+        printf("nickname qabul qilindi\n");
+    } else {
+        printf("nicknameda son yoqligi uchun qabul qilinmadi\n");
+    }
+
+    return 0;
+}

@@ -1,0 +1,30 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char username[100];
+    int i, len, bosh_joy_bor = 0;
+
+    fgets(username, sizeof(username), stdin);
+
+    len = strlen(username);
+    if (len > 0 && username[len - 1] == '\n') {
+        username[len - 1] = '\0';
+        len--;
+    }
+
+    for (i = 0; i < len; i++) {
+        if (username[i] == ' ') {
+            bosh_joy_bor = 1;
+            break;
+        }
+    }
+
+    if (len >= 5 && bosh_joy_bor == 0) {
+        printf("Username to'g'ri\n");
+    } else {
+        printf("Username noto'g'ri\n");
+    }
+
+    return 0;
+}

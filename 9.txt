@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char soz[100];
+    int sanagich[100] = {0};
+    int i, j, len, soni;
+
+    scanf("%99s", soz);
+    len = strlen(soz);
+
+    for (i = 0; i < len; i++) {
+        if (sanagich[i] == 1) {
+            continue;
+        }
+        soni = 1;
+        for (j = i + 1; j < len; j++) {
+            if (soz[i] == soz[j]) {
+                soni++;
+                sanagich[j] = 1;
+            }
+        }
+        printf("%c - %d ta\n", soz[i], soni);
+    }
+
+    return 0;
+}

@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char username[100];
+    char reversed[100];
+    int len, i;
+
+    scanf("%99s", username);
+
+    len = strlen(username);
+    for (i = 0; i < len; i++) {
+        reversed[i] = username[len - 1 - i];
+    }
+    reversed[len] = '\0';
+
+    printf("%s\n", username);
+    printf("%s\n", reversed);
+
+    return 0;
+}

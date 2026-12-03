@@ -1,0 +1,18 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char nik[100];
+    scanf("%s", nik);
+
+    int len = strlen(nik);
+    printf("belgilar: %d\n", len);
+
+    if (len > 10) {
+        printf("nik uzun\n");
+    } else {
+        printf("nik qisqa\n");
+    }
+
+    return 0;
+}

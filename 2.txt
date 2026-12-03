@@ -1,0 +1,18 @@
+#include <stdio.h>
+#include <string.h>
+int main() {
+char gameusername[100];
+
+
+    printf("username kiriting: ");
+    scanf("%99s", gameusername);
+
+    
+   for(int i = 0; gameusername[i] != '\0'; i++){
+       printf("%c\n", gameusername[i]);
+   }
+
+    
+
+    return 0;
+}
